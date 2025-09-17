@@ -941,5 +941,16 @@ namespace TicketDesk.Localization.Domain {
                 return ResourceManager.GetString("TicketTitleShort", resourceCulture);
             }
         }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Department.
+        /// </summary>
+        public static string TicketDepartment
+        {
+            get
+            {
+                return ResourceManager.GetString("TicketDepartment", resourceCulture);
+            }
+        }
     }
 }
